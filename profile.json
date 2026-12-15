@@ -1,0 +1,91 @@
+{
+  "username": "Musharraf-nawaz",
+  "name": "Mohammad Musharraf Nawaz",
+  "roles": [
+    "Forward Deployed Engineer",
+    "Enterprise Salesforce Developer",
+    "Full-stack developer"
+  ],
+  "chips": [
+    "@Musharraf-nawaz"
+  ],
+  "headlines": [
+    "I build full-stack apps, from Spring Boot APIs to Vue front ends.",
+    "Backend first: REST APIs, JWT auth, Docker and CI.",
+    "Exploring serverless with AWS Lambda and DynamoDB."
+  ],
+  "about": "Forward Deployed Engineer and Enterprise Salesforce Developer. I also build full-stack apps across Java and Spring Boot backends, Vue and TypeScript front ends, and Python serverless APIs. In my repos: an inventory management REST API, a Kanban task manager, a serverless to-do API and a small job search app.",
+  "now": "building Job-Reach, a tiny job search app.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/musharrafnawaz",
+      "url": "https://www.linkedin.com/in/musharrafnawaz"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@Musharraf-nawaz",
+      "url": "https://github.com/Musharraf-nawaz"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "Job-Reach",
+      "description": "A tiny job search app: Python API on Render, web UI on Vercel.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Inventory-Management-System-Spring-Boot-master",
+      "description": "Inventory REST API with JWT auth, roles, Flyway migrations and Docker.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "task-management",
+      "description": "Vue 3 + TypeScript task manager with Kanban and list views.",
+      "language": "Vue",
+      "language_color": "#41b883"
+    },
+    {
+      "repo": "Todo-Serverless-api",
+      "description": "Serverless to-do REST API on Lambda and DynamoDB Local, run with Docker Compose.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "java",
+    "spring",
+    "vue",
+    "ts",
+    "js",
+    "py",
+    "html",
+    "css",
+    "mysql",
+    "docker",
+    "flutter",
+    "azure",
+    "aws",
+    "githubactions"
+  ],
+  "skills": [
+    "Salesforce",
+    "CRM",
+    "Informatica",
+    "Oracle",
+    "Data Migration",
+    "Data Engineering"
+  ],
+  "theme": "graphite",
+  "logos": [
+    "java",
+    "python",
+    "devops",
+    "salesforce"
+  ]
+}
