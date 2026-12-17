@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Musharraf-nawaz/Job-Reach"><img src="assets/project-1.svg" width="49%" alt="Job-Reach: A tiny job search app: Python API on Render, web UI on Vercel."></a>
-  <a href="https://github.com/Musharraf-nawaz/Inventory-Management-System-Spring-Boot-master"><img src="assets/project-2.svg" width="49%" alt="Inventory-Management-System-Spring-Boot-master: Inventory REST API with JWT auth, roles, Flyway migrations and Docker."></a>
-  <a href="https://github.com/Musharraf-nawaz/task-management"><img src="assets/project-3.svg" width="49%" alt="task-management: Vue 3 + TypeScript task manager with Kanban and list views."></a>
-  <a href="https://github.com/Musharraf-nawaz/Todo-Serverless-api"><img src="assets/project-4.svg" width="49%" alt="Todo-Serverless-api: Serverless to-do REST API on Lambda and DynamoDB Local, run with Docker Compose."></a>
+  <a href="https://github.com/grafana/grafana/pull/140634"><img src="assets/project-1.svg" width="49%" alt="grafana/grafana: Text panel: show which markup HTML sanitization filtered, right in edit mode."></a>
+  <a href="https://github.com/kubetail-org/kubetail/pull/2418"><img src="assets/project-2.svg" width="49%" alt="kubetail-org/kubetail: Fixed bats tests whose negated checks could never fail, plus a lint guard."></a>
+  <a href="https://github.com/objectionary/eo/pull/10261"><img src="assets/project-3.svg" width="49%" alt="objectionary/eo: Fixed undercounted memory for dead threads in the EO runtime&#x27;s Consumed."></a>
+  <a href="https://github.com/Portwood-Global-Solutions/Portwood/pull/756"><img src="assets/project-4.svg" width="49%" alt="Portwood-Global-Solutions/Portwood: Salesforce doc generation: dates no longer render a day early west of UTC."></a>
 </p>
 
 <p align="center">

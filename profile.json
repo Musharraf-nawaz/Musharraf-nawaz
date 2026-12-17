@@ -30,31 +30,39 @@
       "url": "https://github.com/Musharraf-nawaz"
     }
   ],
-  "work_subtitle": "things I built",
+  "work_subtitle": "open-source contributions",
   "projects": [
     {
-      "repo": "Job-Reach",
-      "description": "A tiny job search app: Python API on Render, web UI on Vercel.",
-      "language": "Python",
-      "language_color": "#3572A5"
+      "repo": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana/pull/140634",
+      "description": "Text panel: show which markup HTML sanitization filtered, right in edit mode.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "cta": "PR #140634 ->"
     },
     {
-      "repo": "Inventory-Management-System-Spring-Boot-master",
-      "description": "Inventory REST API with JWT auth, roles, Flyway migrations and Docker.",
+      "repo": "kubetail-org/kubetail",
+      "url": "https://github.com/kubetail-org/kubetail/pull/2418",
+      "description": "Fixed bats tests whose negated checks could never fail, plus a lint guard.",
+      "language": "Shell",
+      "language_color": "#89e051",
+      "cta": "PR #2418 ->"
+    },
+    {
+      "repo": "objectionary/eo",
+      "url": "https://github.com/objectionary/eo/pull/10261",
+      "description": "Fixed undercounted memory for dead threads in the EO runtime's Consumed.",
       "language": "Java",
-      "language_color": "#b07219"
+      "language_color": "#b07219",
+      "cta": "PR #10261 ->"
     },
     {
-      "repo": "task-management",
-      "description": "Vue 3 + TypeScript task manager with Kanban and list views.",
-      "language": "Vue",
-      "language_color": "#41b883"
-    },
-    {
-      "repo": "Todo-Serverless-api",
-      "description": "Serverless to-do REST API on Lambda and DynamoDB Local, run with Docker Compose.",
-      "language": "Python",
-      "language_color": "#3572A5"
+      "repo": "Portwood-Global-Solutions/Portwood",
+      "url": "https://github.com/Portwood-Global-Solutions/Portwood/pull/756",
+      "description": "Salesforce doc generation: dates no longer render a day early west of UTC.",
+      "language": "Apex",
+      "language_color": "#1797c0",
+      "cta": "PR #756 ->"
     }
   ],
   "tools": [
