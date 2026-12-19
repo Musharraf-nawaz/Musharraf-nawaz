@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, vue, ts, js, py, html, css, mysql, docker, flutter, azure, aws, githubactions, Salesforce, CRM, Informatica, Oracle, Data Migration, Data Engineering">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, vue, ts, js, py, html, Go, css, mysql, docker, flutter, azure, aws, githubactions, Rust, Salesforce, CRM, Informatica, Oracle, Data Migration, Data Engineering, Automation, n8n">
 </p>
 
 <p align="center">

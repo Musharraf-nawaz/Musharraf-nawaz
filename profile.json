@@ -73,13 +73,15 @@
     "js",
     "py",
     "html",
+    "go",
     "css",
     "mysql",
     "docker",
     "flutter",
     "azure",
     "aws",
-    "githubactions"
+    "githubactions",
+    "rust"
   ],
   "skills": [
     "Salesforce",
@@ -87,7 +89,9 @@
     "Informatica",
     "Oracle",
     "Data Migration",
-    "Data Engineering"
+    "Data Engineering",
+    "Automation",
+    "n8n"
   ],
   "theme": "graphite",
   "logos": [
